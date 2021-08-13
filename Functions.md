@@ -1,8 +1,6 @@
-## Functions
-
 This page contains documentation for functions you might need when adding functionality to the parent theme. There aren't many so far; most functions are specific to the theme functions, and aren't really for development.
 
-### cfg()
+## cfg()
 
 You'll need this one if you're defining—or checking—a site's config variable.
 
